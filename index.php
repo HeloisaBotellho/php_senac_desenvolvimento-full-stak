@@ -21,15 +21,15 @@
     <button><a href="exercicio12.php">Exercício 12</a></button>
     <br><br>
     <h1>Revisão<h1/>
-    <button>Exercício 13</button>
-    <button>Exercício 14</button>
-    <button>Exercício 15</button>
-    <button>Exercício 16</button>
-    <button>Exercício 17</button>
-    <button>Exercício 18</button>
-    <button>Exercício 19</button>
-    <button>Exercício 20</button><br>
-    <button>Exercício 21</button>
+    <button><a href="revisao01.php">Exercício 13</a></button>
+    <button><a href="revisao03.php">Exercício 14</a></button>
+    <button><a href="revisao05.php">Exercício 15</a></button>
+    <button><a href="revisao06.php">Exercício 16</a></button>
+    <button><a href="revisao08.php">Exercício 17</a></button>
+    <button><a href="revisao09.php">Exercício 18</a></button>
+    <button><a href="revisao02.php">Exercício 19</a></button>
+    <button><a href="revisao11.php">Exercício 20</a></button><br>
+    <button><a href="revisao12.php">Exercício 21</a></button>
     <button>Exercício 22</button>
     <button>Exercício 23</button>
     <button>Exercício 24</button>

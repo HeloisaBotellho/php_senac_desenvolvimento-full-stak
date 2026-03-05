@@ -155,8 +155,103 @@
             return "impar";
         }
     }
+
+    // 01. leia dois numeros e determine o maior deles
+    function verificarnum ($num,$num1){
+        if($num > $num1){
+            return"O maior numero é o $num ";
+          }else{
+            return"O maior numero é $num1 ";
+        }   
+    }//fim do metodo 
     
-   
+   // 03. imprima 100 numeros com para.
+
+   // 5. verifique se um numero é multiplo de 3 e de 5 ao mesmo tempo.
+   function verificarmultiplo ($num){
+        if($num % 3 == 0 || $num % 5 == 0){
+            return"o numero indicado é $num,multiplo de 3 ou 5";
+        }else{
+            return"o numero indicado $num,não é multiplo de 3 ou 5";
+        }
+    }//fim do metodo
+
+   // 6. verifique tres numeros e informe se é triangulo equilatero,isoceles, ou escaleno.
+   function triangulo ($num){
+        if($num == 3){
+            return "o triangulo é equilátero";
+        }else if($num == 2){
+            return "o triangulo é isósceles";
+        }else if($num == 0){
+            return "o triangulo é escaleno";
+        } 
+    }//fim metodo
+
+   // 8. leia idades com enquanto até uma idade negativa ser digitada.
+   function leridade ($num1,$num2,$num3,$num4,$num5,$num6,$num7,$num8,$num9,$num10){
+        $media = ((int)$num1+(int)$num2+(int)$num3+(int)$num4+(int)$num5+(int)$num6+(int)$num7+(int)$num8+(int)$num9+(int)$num10)/10;
+             return "A media é $media";
+    }// fim do metodo
+
+    // 9. leia 10 numeros calcule a media,Mostre os que estão acima dela.
+    function lermediaidade ($num1,$num2,$num3,$num4,$num5,$num6,$num7,$num8,$num9,$num10){
+        $media = ((int)$num1+(int)$num2+(int)$num3+(int)$num4+(int)$num5+(int)$num6+(int)$num7+(int)$num8+(int)$num9+(int)$num10)/10;
+            if($num1||$num2||$num3||$num4||$num5||$num6||$num7||$num8||$num9||$num10 > $media ){
+                return "os numeros maiores são o $media";
+           
+                return "A media é $media "; 
+            }
+    }// fim do metodo
+
+    // 02.crie uma matriz identidade 4x4.
+   function mostrarMatriz($matriz){
+        for($i=0;$i<=3;$i++){
+        for($j=0;$j<=3;$j++){
+             echo $matriz[$i][$j]." ";
+            }
+             echo "<br>";
+         }
+    }//fim do metodo
+
+    // 11.calcule o fatorial de um numero com enquanto. 
+    function fatorial($numero){
+        $fatorial = 1;
+        $i =1;
+       
+      while($i <= $numero){
+          $fatorial = $fatorial * $i;
+          $i++;
+      }
+          return "$fatorial";
+    }//fim do metodo
+
+    //12. insira o codigo e encontre o produto
+    function codigoMercado($num){
+        switch($num){
+            case 1:
+                return "leite. corredor 5";
+                break;
+            case 2:
+                return "feijao. corredor 6 ";
+                break;
+            case 3:
+                return "arroz. corredor 2 ";
+                break;
+            case 4:
+                return "shampoo. corredor 67";
+                break;
+            case 5:
+                return "esponja. corredor 1 ";
+                break;
+                default:
+                return "o numero informado e invalido";
+                break;
+        }
+ 
+    }//fim do metodo
+ 
+
+
     
    
 
