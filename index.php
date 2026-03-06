@@ -30,11 +30,11 @@
     <button><a href="revisao02.php">Exercício 19</a></button>
     <button><a href="revisao11.php">Exercício 20</a></button><br>
     <button><a href="revisao12.php">Exercício 21</a></button>
-    <button>Exercício 22</button>
-    <button>Exercício 23</button>
-    <button>Exercício 24</button>
-    <button>Exercício 25</button>
-    <button>Exercício 26</button>
+    <button><a href="revisao04.php">Exercício 22</a></button>
+    <button><a href="revisao07.php">Exercício 23</a></button>
+    <button><a href="revisao15.php">Exercício 24</a></button>
+    <button><a href="revisao20.php">Exercício 25</a></button>
+    <button><a href="revisao10.php">Exercício 26</a></button>
     <button>Exercício 27</button>
     <button>Exercício 28</button>
     <button>Exercício 29</button>

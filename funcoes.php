@@ -249,7 +249,74 @@
         }
  
     }//fim do metodo
- 
+
+    // 04. leia 10 numeros inteiros e armazene em um vetor só os pares
+    function mostrarVetor($vetor){
+        for($i=0;$i<count($vetor);$i++){
+                echo $vetor[$i];
+        }
+
+        foreach($vetor as $valor){
+            echo $valor."<br>";
+        }
+
+    }//fim do mostrar vetor
+
+    // 07. leia uma matriz 3x3 e leia uma diagonal principal
+    function mostrar($matriz){
+        for($i=0;$i< 3;$i++){
+            for($j=0;$j< 3;$j++){
+                if($i==$j){
+                echo $matriz[$i][$j]." ";
+                }
+            }
+            echo "<br>";
+        }
+    }//fim do metodo
+
+    // 15.calcule a soma dos numeros de 1 a N com enquanto
+    function somaDosNum(){
+            $soma = 0;
+        
+            for($i=1;$i <= 10; $i++){
+                $soma += $i;
+            }
+            
+        return "$soma";
+        }
+    
+    // 20.calcule a media de tres notas e diga se o aluno foi aprovado
+    function mediaDoAluno ($num1,$num2,$num3){
+        $media = ($num1+$num2+$num3)/3;
+        if($media >= 7 ){
+            return "voce esta na media";      
+        }else{
+            return "voce nao esta na media";
+        }
+    }
+
+    // 10.leia uma matriz 4x4 e exiba a maior linha
+    function matrizmostrar($matriz){
+       $soma = 0; 
+       $maiorLinha = 0;
+       $maiorSoma  = 0;
+        for($i=0;$i<4;$i++){
+            for($j=0;$j<4;$j++){
+                $soma = $soma + $matriz[$i][$j];
+                if($i == 0){
+                    $maiorLinha = 0;
+                    $maiorSoma = $soma;
+                }
+            }
+            if($soma > $maiorSoma){
+                $maiorSoma = $soma;
+                $maiorLinha = $i;
+            }
+        }
+
+        echo "A maior linha é: $i";
+    }//fim do metodo
+    
 
 
     
